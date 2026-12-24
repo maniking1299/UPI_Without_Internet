@@ -402,4 +402,4 @@ For a college / portfolio project: name the concept honestly as **"mesh-routed d
 
 ## License
 
-Demo code, no license. Use it however you want for learning.
+**Portfolio of [Manish Kumar](https://github.com/maniking1299)** · B.Tech CSE, Quantum University · Class of 2027
