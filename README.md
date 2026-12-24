@@ -400,6 +400,17 @@ For a college / portfolio project: name the concept honestly as **"mesh-routed d
 
 ---
 
-## License
+---
 
-**Portfolio of [Manish Kumar](https://github.com/maniking1299)** · B.Tech CSE, Quantum University · Class of 2027
+## Author
+
+**Manish Kumar**  
+B.Tech Computer Science, Quantum University, Roorkee  
+[GitHub](https://github.com/maniking1299) |
+[LinkedIn](https://linkedin.com/in/manishkumar1299)
+
+---
+
+> Portfolio study focused on Java backend development, Spring Boot, REST APIs, hybrid encryption, transaction idempotency, concurrency control and mesh-based deferred payment settlement.
+
+Original implementation by [Pratyush Narain](https://github.com/perryvegehan).
